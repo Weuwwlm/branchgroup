@@ -69,6 +69,37 @@
   .footer-brand img{width:108px !important;height:58px !important}
 }
 
+
+/* Consent checkbox: explicit compact, visible and touch-friendly control. */
+.field .checkline{
+  display:flex; align-items:flex-start; gap:10px; width:fit-content; max-width:100%;
+  min-height:34px; cursor:pointer; user-select:none; -webkit-user-select:none;
+  line-height:1.5;
+}
+.field .checkline input[type="checkbox"]{
+  -webkit-appearance:none !important; appearance:none !important;
+  display:grid !important; place-content:center;
+  flex:0 0 19px !important; width:19px !important; min-width:19px !important;
+  max-width:19px !important; height:19px !important; min-height:19px !important;
+  margin:1px 0 0 !important; padding:0 !important;
+  border:1.5px solid #aaa !important; border-radius:4px !important;
+  background:#fff !important; box-shadow:none !important;
+  cursor:pointer; transition:background-color .16s ease,border-color .16s ease;
+}
+.field .checkline input[type="checkbox"]::after{
+  content:""; width:5px; height:9px;
+  border:solid #fff; border-width:0 2px 2px 0;
+  transform:rotate(45deg) translate(-1px,-1px);
+  opacity:0; transition:opacity .12s ease;
+}
+.field .checkline input[type="checkbox"]:checked{
+  background:var(--red) !important; border-color:var(--red) !important;
+}
+.field .checkline input[type="checkbox"]:checked::after{opacity:1}
+.field .checkline input[type="checkbox"]:focus-visible{
+  outline:3px solid rgba(217,0,0,.2); outline-offset:3px;
+}
+.field .checkline span{display:block; min-width:0}
 </style>
 </head>
 <body>
